@@ -3,7 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Open Tools Bar</title>
+    <title>Open Tools Bar | Personal calculators, EV and household finance tools</title>
+    <meta name="description" content="A local-first dashboard for scientific calculators, mortgage estimates, EV energy logs, weather, currency and household finance simulations. 个人工具聚合。">
+    <link rel="canonical" href="https://blackkcold.github.io/tools-bar/">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
@@ -22,7 +24,16 @@
                 <div id="panels-grid" class="panels-grid"></div>
             </section>
             <h2 class="md-typescale-title-medium" style="margin-bottom:15px;margin-top:30px;">全部工具</h2>
-            <div id="plugin-grid" class="plugin-grid"></div>
+            <div id="plugin-grid" class="plugin-grid">
+                <section id="tool-catalog-fallback" aria-labelledby="tool-catalog-title">
+                    <h3 id="tool-catalog-title">个人工具 / Personal tools</h3>
+                    <p>科学计算器、房贷组合估算、购车计算、电车电费日志、汇率与天气参考、蒙特卡洛家庭资产情景模拟。</p>
+                    <p lang="en">Scientific calculator, mortgage and car cost estimates, EV energy logs, currency and weather references, and household finance scenario simulations.</p>
+                    <p>天气和汇率等功能需要外部数据；金融和仿真结果仅供学习参考。启用 JavaScript 后，可在仪表盘中打开实际工具。</p>
+                    <p lang="en">Enable JavaScript to open the tools. Online modules use external data, and estimates are educational rather than financial advice.</p>
+                    <a href="https://github.com/blackkcold/tools-bar#readme">工具说明 / User guide</a>
+                </section>
+            </div>
         </main>
     </div>
 
