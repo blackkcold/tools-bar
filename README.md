@@ -7,6 +7,14 @@
 
 ---
 
+**Tools Bar — Personal Tools Dashboard.** Open the [live browser dashboard / 在线工具入口](https://blackkcold.github.io/tools-bar/) to find calculators, mortgage and vehicle cost models, EV energy logs, a household finance scenario simulator, weather and currency references.
+
+Try the scientific calculator by selecting **高级科学计算器** under **全部工具**. The dashboard loads the module from the same site. For financial simulations, start with hypothetical defaults, not confidential data.
+
+> Privacy and data boundary: local-first does not mean offline-only. Weather and currency modules request external public data, and financial figures and presets may be delayed or outdated. Treat results as educational estimates, not personalized financial advice; verify current terms independently.
+
+> 数据边界：本地优先不等于完全离线。天气、汇率等模块需要外部数据，请独立核对金融产品、利率和税费信息。仿真仅用于学习比较情景，不构成个人财务建议。
+
 ## ✨ 项目特点
 
 - **本地优先**：主要数据保存在浏览器 `localStorage`，减少外部依赖。
@@ -95,7 +103,7 @@ Tools Bar/
    ```
 2. 进入项目目录后启动静态服务，例如：
    ```bash
-   python3 -m http.server 8000
+   python3 -m http.server 8000 --bind 127.0.0.1
    ```
 3. 打开 `http://127.0.0.1:8000/` 查看页面。
 
