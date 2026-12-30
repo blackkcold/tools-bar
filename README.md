@@ -3,6 +3,8 @@
 [![Demo](https://img.shields.io/badge/Live%20Demo-在线体验-success?style=for-the-badge&logo=githubpages)](https://blackkcold.github.io/tools-bar/)
 [![Tech Stack](https://img.shields.io/badge/Tech-HTML5%20%7C%20CSS3%20%7C%20Vanilla%20JS-blue?style=for-the-badge)]()
 
+[![License: MITNC-1.0](https://img.shields.io/badge/project%20license-MITNC--1.0-blue.svg)](LICENSE)
+
 > 一个本地优先、纯前端的个人工具聚合平台。主打轻依赖、低维护和快速访问，常用工具可以固定到 Dashboard 作为小组件预览。
 
 ---
@@ -108,3 +110,10 @@ Tools Bar/
 3. 打开 `http://127.0.0.1:8000/` 查看页面。
 
 如果你习惯用 VS Code，也可以直接用 Live Server 打开 `index.html`。
+
+
+## 许可 / License
+
+本仓库可依法许可的原创材料采用 [MITNC-1.0](LICENSE)（`LicenseRef-MITNC-1.0`），属于源码可用（source-available），并非 OSI 认可的开源许可。第 2 节明确保留针对 Anthropic 及定义的相关方的权利。已有授权及第三方库、字体、API 和独立授权材料继续适用原条款，详见 [NOTICE](NOTICE)。
+
+Project-owned material is source-available under MITNC-1.0, not an OSI-approved open-source license. Section 2 reserves rights against Anthropic and defined excluded parties. Existing grants and third-party terms remain intact.
