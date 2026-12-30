@@ -1,0 +1,7 @@
+# License scope and existing rights
+
+The root `LICENSE` states the MITNC-1.0 terms for the project-owned source, documentation, and other material that its copyright holder is entitled to license. Any previously granted rights remain intact.
+
+Externally loaded libraries and assets (including Vue, Chart.js, SheetJS, Tailwind CSS, Google Fonts Inter and Material Icons), external APIs, data and independently licensed or third-party material retain their own licenses and terms; they are not relicensed by this file. Existing attribution and copyright notices must be retained.
+
+MITNC-1.0 is a source-available license, not an OSI-approved open-source license.
